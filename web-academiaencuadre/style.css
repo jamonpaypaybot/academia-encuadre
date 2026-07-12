@@ -460,6 +460,60 @@ a { text-decoration: none; color: inherit; }
   text-decoration: line-through;
 }
 
+/* VÍDEOS */
+.videos {
+  padding: 100px 0;
+  background: var(--blanco);
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 28px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.video-card {
+  background: var(--gris-claro);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  transition: all 0.3s;
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-fuerte);
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.video-info {
+  padding: 20px 24px;
+}
+
+.video-info h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--negro);
+  line-height: 1.3;
+}
+
 /* SOBRE MÍ */
 .sobre-inner {
   display: grid;
