@@ -468,10 +468,8 @@ a { text-decoration: none; color: inherit; }
 
 .videos-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(2, 1fr);
   gap: 28px;
-  max-width: 800px;
-  margin: 0 auto;
 }
 
 .video-card {
@@ -770,6 +768,7 @@ a { text-decoration: none; color: inherit; }
 /* RESPONSIVE */
 @media (max-width: 900px) {
   .cursos-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+  .videos-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
   .testimonios-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
   .nivel-inner { grid-template-columns: 1fr; gap: 48px; }
   .sobre-inner { grid-template-columns: 1fr; gap: 48px; }
